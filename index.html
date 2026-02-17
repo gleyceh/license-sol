@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diário Cósmico da Mel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="constellation"></canvas>
+<div class="stars"></div>
+
+
+<audio id="music" loop>
+  <source src="teste.mp3" type="audio/mpeg">
+</audio>
+
+<button id="musicBtn">🎧 Música</button>
+
+<div class="book-container">
+  <div class="book">
+    <div class="page cover">
+      <h1>Diário Cósmico</h1>
+      <p>Da Mel 🌌</p>
+      <span> Bem-vinda novamente minha suprema 👑</span>
+    </div>
+
+    <div class="page">
+      <h2>Introdução</h2>
+      <p>Este mim diário não mede páginas.<br>Mede o tempo, a saudade e as estrelas.</p>
+    </div>
+
+    <div class="page">
+      <h2>🌌 Astronomia</h2>
+      <p>Estrelas nascem quando nuvens de hidrogênio colapsam. O núcleo aquece e inicia fusão nuclear.</p>
+    </div>
+
+    <div class="page" id="timePage">
+      <h2 id="timeTitle"></h2>
+      <p id="timeText"></p>
+    </div>
+
+    <div class="page">
+      <h2>⏳ Relatividade</h2>
+      <p>O tempo desacelera em campos gravitacionais extremos. Satélites corrigem isso diariamente.</p>
+    </div>
+
+    <div class="page">
+      <h2>🌀 Caos</h2>
+      <p>Supernovas não são falhas. São eventos necessários para criar elementos pesados.</p>
+    </div>
+    <div class="page">
+      <h2>🪐 você</h2>
+      <p>Saturno perdi na sua beleza. Graças aos deuses, Deus e seus pais por isso.</p>
+    </div>
+    
+<div class="page">
+  <h2>👑 Decreto Real</h2>
+  <p>Fica oficialmente declarado que todo cometa deve pedir autorização antes de brilhar mais que a Senhorita Mel.</p>
+</div>
+
+<div class="page">
+  <h2>🛸 Aviso Alienígena</h2>
+  <p>Em caso de invasão extraterrestre, informo que já negociei sua soberania universal.</p>
+</div>
+
+<div class="page">
+  <h2>📜 Proclamação Antiga</h2>
+  <p>Ó Madame, se eu vivesse na idade média, enfrentaria dragões cósmicos apenas para escrever-lhe poemas.</p>
+</div>
+
+<div class="page">
+  <h2>🪐 Teoria Científica</h2>
+  <p>Existe 99% de chance de você ser a causa da expansão acelerada do universo.</p>
+</div>
+
+    <div class="page final">
+      <h2>Epílogo Científico</h2>
+      <p>Cada átomo do seu corpo foi criado dentro de estrelas.<br>Você não observa o universo, você é o universo.</p>
+    </div>
+    
+
+    <!-- Navegação -->
+    <button id="prevBtn" class="navBtn">☀️</button>
+    <button id="nextBtn" class="navBtn">🌙</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
